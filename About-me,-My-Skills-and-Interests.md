@@ -6,7 +6,7 @@ Throughout the past years in academia, I have developed my skills using digital 
 
 However, after studying at the university for a semester, I have changed my views on Data Science, even though it could be used to enhance my employability skills. I find the industry fascinating and have developed a particular interest in programming and database design. I am currently working on my Semester 1 assignments, and you should be able to find two of these projects in my other GitHub repositories. You will see these at the bottom of the page.
 
-I am interested in pursuing a career in Information Technology or Data Science. However, I want to work in a field where I can use my skills to make a difference.
+I am interested in pursuing a career in Information Technology or Data Science. However, I want to work in a field where I can use my skills to make a difference. I am not sure where I want to end up, but I hope to discover that along the way.
 
 Skills:
 - Python
@@ -27,7 +27,7 @@ Interests:
 - Environmental Sustainability
 - Equality and Human Rights
 
-GitHub Projects:
+GitHub Projects and Links:
 
 INF6027 - Introduction to Data Science
 
