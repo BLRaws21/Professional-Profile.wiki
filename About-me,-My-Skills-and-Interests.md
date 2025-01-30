@@ -29,7 +29,7 @@ Interests:
 
 GitHub Projects and Links:
 
-INF6027 - Introduction to Data Science
+[INF6027 - Introduction to Data Science](https://github.com/BLRaws21/INF6027/wiki/About-the-Project)
 
 [INF4000 - Data Visualisation](https://github.com/BLRaws21/INF4000)
 
